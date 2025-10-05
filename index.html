@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top_nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About me</a>
+        <a href="gallery.html">Gallery</a><br>
+        
+
+    </div><br>
+    <div class="carousel_container">
+        <img class="myslides" src="OIP.jpeg" > 
+        <img class="myslides" src="OIP (1).jpeg" >
+        <img class="myslides" src="OIP (2).jpeg" >
+        <img class="myslides" src="OIP (3).jpeg" >
+
+    </div>
+    <script>
+        var index=0;
+        carousel();
+        function carousel(){
+            var x=document.getElementsByClassName ("myslides");
+            var i;
+            for (i=0;i<x.length;i++){
+                x[i].style.display="none";
+               
+            }
+            index++;
+            if(index>x.length){
+                index=1;
+            }
+            x[index-1].style.display="block"
+            setTimeout(carousel,2000)
+        }
+    </script>
+</body>
+</html>

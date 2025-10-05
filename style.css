@@ -1,0 +1,23 @@
+.top_nav{
+    background-color: aqua;
+    overflow: hidden;
+}
+.top_nav a{
+    color: black;
+    text-align: center;
+    padding: 20px 20px 20px 20px;
+    float: left;
+    
+}
+.top_nav a.active{
+    background-color: rgb(221, 61, 61);
+    
+}
+.top_nav a:hover{
+    background-color: blueviolet;
+    color: aliceblue;
+}
+.myslides{
+   height:500px;
+   width:100%;
+}

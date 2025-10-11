@@ -21,3 +21,22 @@
    height:500px;
    width:100%;
 }
+.dark{
+    background-color: black;
+    text-align: center;
+    color: aliceblue;
+}
+.image{
+    border: 3px solid greenyellow;
+   margin-right: 20px;
+}
+img{
+    padding: 20px 20px 20px 20px;
+}
+.player{
+    color: black;
+    font-size: x-large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 500;
+    
+}
